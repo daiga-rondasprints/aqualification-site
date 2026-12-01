@@ -35,3 +35,9 @@ Remove the old SiteGround hosting A record for the apex if it conflicts. Propaga
 ## Editing content
 
 Everything is in `index.html` — one file, inline CSS and JS. The public site is Latvian-only for now; do not add a language toggle or hidden English copy until the Latvian version is approved.
+
+### Seminar schedule
+
+The seminar calendar lives in `#seminar-schedule` inside the seminars section of `index.html`. Each seminar is an `<li class="sem">` with `data-start` / `data-end` (YYYY-MM-DD), `data-label` and `data-title`. On page load, a small script compares these dates with today's date in Riga. It marks past seminars as "Noticis", hides their registration buttons, highlights the next seminar and updates the "Nākamais seminārs" link in the hero. Keep the static `is-past` / `is-next` classes roughly current for no-JS visitors, and update the `EducationEvent` JSON-LD in `<head>` when seminars change.
+
+Raw content from Lena goes in `inputs/`, which is git-ignored and not published.

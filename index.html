@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aqualification — Dr. Jeļena Solovjova | Peldēšanas treneru tālākizglītība</title>
-<meta name="description" content="Sporta treneru tālākizglītības semināri, konsultācijas peldēšanas tehnikas pilnveidei un pieredzes apmaiņa ar Dr. Jeļenu Solovjovu.">
+<meta name="description" content="Peldēšanas treneru tālākizglītības semināri 2026./2027. gadā Ogrē, konsultācijas peldēšanas tehnikas pilnveidei un pieredzes apmaiņa ar Dr. Jeļenu Solovjovu.">
 <meta name="keywords" content="peldēšana, peldēšanas treneru tālākizglītība, peldēšanas semināri, Jeļena Solovjova, sporta zinātne, Latvija">
 
 <!-- Open Graph -->
@@ -24,6 +24,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400..800;1,400..800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "EducationEvent", "name": "Sporta peldēšanas veids — brass", "startDate": "2026-10-18T09:00:00+03:00", "endDate": "2026-10-18T16:00:00+03:00", "url": "https://forms.gle/DjcBddpnK1Dsy1ZX9", "location": { "@id": "#neptuns" }, "organizer": { "@id": "#aqualification" }, "performer": { "@id": "#solovjova" }, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "inLanguage": "lv" },
+    { "@type": "EducationEvent", "name": "Sporta peldēšanas veids — tauriņstils", "startDate": "2026-11-01T09:00:00+02:00", "endDate": "2026-11-01T16:00:00+02:00", "url": "https://forms.gle/n3E2LFsKQq45Cg9J8", "location": { "@id": "#neptuns" }, "organizer": { "@id": "#aqualification" }, "performer": { "@id": "#solovjova" }, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "inLanguage": "lv" },
+    { "@type": "EducationEvent", "name": "Peldēšanas didaktika", "startDate": "2026-11-15T09:00:00+02:00", "endDate": "2026-11-16T16:00:00+02:00", "url": "https://forms.gle/avstLTfFiVCfi5AC7", "location": { "@id": "#neptuns" }, "organizer": { "@id": "#aqualification" }, "performer": { "@id": "#solovjova" }, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "inLanguage": "lv" },
+    { "@type": "EducationEvent", "name": "Peldētāju funkcionālās un tehniskās sagatavotības mijiedarbība", "startDate": "2026-12-13T09:00:00+02:00", "endDate": "2026-12-14T16:00:00+02:00", "url": "https://aqualification.lv/#seminar-schedule", "location": { "@id": "#neptuns" }, "organizer": { "@id": "#aqualification" }, "performer": { "@id": "#solovjova" }, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "inLanguage": "lv" },
+    { "@type": "EducationEvent", "name": "Plecu joslas un kakla daļas traumu iemesli un profilaktiskā metodika peldēšanā", "startDate": "2027-01-10", "url": "https://aqualification.lv/#seminar-schedule", "location": { "@id": "#neptuns" }, "organizer": { "@id": "#aqualification" }, "performer": { "@id": "#solovjova" }, "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "inLanguage": "lv" },
+    { "@type": "Place", "@id": "#neptuns", "name": "Peldbaseins “Neptūns”", "address": { "@type": "PostalAddress", "streetAddress": "Meža prospekts 9", "addressLocality": "Ogre", "addressCountry": "LV" } },
+    { "@type": "Organization", "@id": "#aqualification", "name": "BDR Aqualification.lv", "url": "https://aqualification.lv/" },
+    { "@type": "Person", "@id": "#solovjova", "name": "Dr. Jeļena Solovjova" }
+  ]
+}
+</script>
 
 <style>
 /* ===== Reset & Base ===== */
@@ -289,6 +305,17 @@ nav.site .container { display: flex; align-items: center; justify-content: flex-
   margin-bottom: 36px;
 }
 .hero-cta-group { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.hero-next {
+  display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;
+  margin: -14px 0 30px; padding: 10px 16px; max-width: 100%;
+  border-radius: 8px; border: 1px solid rgba(94, 234, 212, 0.45);
+  background: rgba(4, 31, 42, 0.6); color: var(--canvas);
+  font-size: 14px; line-height: 1.4; transition: border-color 0.3s ease, background 0.3s ease;
+}
+.hero-next:hover { border-color: var(--aqua-light); background: rgba(4, 31, 42, 0.78); }
+.hero-next[hidden] { display: none; }
+.hero-next-label { font-weight: 800; color: var(--aqua-light); text-transform: uppercase; letter-spacing: 0.06em; font-size: 12px; }
+.hero-next-text { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(94, 234, 212, 0.6); }
 .btn {
   display: inline-flex; align-items: center; gap: 10px;
   padding: 16px 28px; border-radius: 100px;
@@ -596,14 +623,88 @@ nav.site .container { display: flex; align-items: center; justify-content: flex-
 .seminars-meta .cert-badge svg { color: var(--aqua-light); flex-shrink: 0; }
 @media (max-width: 900px) { .seminars-intro { grid-template-columns: 1fr; gap: 32px; } }
 
-.seminars-caption {
-  font-family: var(--serif); font-style: italic;
-  font-size: clamp(22px, 2.7vw, 34px); line-height: 1.38; color: var(--canvas);
-  padding: clamp(28px, 4vw, 54px); background: var(--ink-strong); border-radius: 8px;
-  border: 1px solid rgba(217, 249, 157, 0.42); margin-bottom: 48px;
-  box-shadow: 0 30px 70px -46px rgba(4, 31, 42, 0.8);
-  font-variation-settings: "SOFT" 80;
-  max-width: 980px;
+.inline-link { color: var(--pool); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.inline-link:hover { color: var(--aqua); }
+
+/* Seminar schedule */
+.sem-schedule { margin-bottom: 72px; }
+.sem-schedule-head { margin-bottom: 28px; }
+.sem-schedule-head .eyebrow { display: inline-block; margin-bottom: 14px; }
+.sem-schedule-head h3,
+.topics-head h3 { font-size: clamp(30px, 3.4vw, 46px); color: var(--ink-strong); line-height: 1.08; text-wrap: balance; }
+.sem-schedule-head h3 em,
+.topics-head h3 em { font-style: italic; color: var(--pool); }
+.sem-list {
+  list-style: none; display: grid; gap: 2px;
+  background: rgba(4, 31, 42, 0.18); border-radius: 8px; overflow: hidden;
+  box-shadow: 0 26px 60px -50px rgba(4, 31, 42, 0.65);
+}
+.sem {
+  display: grid; grid-template-columns: 170px minmax(0, 1fr) 230px; gap: 32px;
+  padding: 30px 34px; background: rgba(244, 251, 248, 0.98); align-items: start;
+}
+.sem-date { display: flex; flex-direction: column; gap: 4px; }
+.sem-day { font-family: var(--serif); font-size: 30px; line-height: 1.05; color: var(--pool); font-weight: 500; }
+.sem-weekday { font-size: 13px; font-weight: 700; color: var(--ink); }
+.sem-time { font-size: 13px; color: #3d5361; font-weight: 600; }
+.sem-status {
+  display: inline-block; margin-bottom: 10px; padding: 4px 10px; border-radius: 100px;
+  font-size: 12px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+}
+.sem-status:empty { display: none; }
+.sem-title { font-family: var(--serif); font-size: 23px; line-height: 1.25; font-weight: 500; color: var(--ink-strong); margin-bottom: 10px; text-wrap: balance; }
+.sem-lead,
+.sem-theses p { font-size: 15px; line-height: 1.6; color: #102b36; max-width: 68ch; }
+.sem-theses { margin-top: 10px; }
+.sem-theses summary {
+  cursor: pointer; display: inline-block; font-size: 14px; font-weight: 700; color: var(--pool);
+  text-decoration: underline; text-underline-offset: 3px; padding: 4px 0;
+}
+.sem-theses summary::-webkit-details-marker { display: none; }
+.sem-theses summary::before { content: "+ "; }
+.sem-theses[open] summary::before { content: "− "; }
+.sem-theses summary:focus-visible,
+.sem-btn:focus-visible,
+.sem-alt:focus-visible,
+.hero-next:focus-visible { outline: 3px solid var(--aqua-bright); outline-offset: 3px; border-radius: 4px; }
+.sem-theses p { margin-top: 10px; }
+.sem-place { margin-top: 14px; font-size: 13px; font-weight: 600; color: #3d5361; }
+.sem-place::before { content: "📍 "; }
+.sem-action { display: flex; flex-direction: column; align-items: stretch; gap: 10px; padding-top: 4px; }
+.sem-btn {
+  display: inline-flex; justify-content: center; align-items: center; text-align: center;
+  padding: 13px 18px; border-radius: 100px; background: var(--ink-strong); color: var(--canvas);
+  font-size: 14px; font-weight: 700; line-height: 1.3; transition: background 0.3s ease, transform 0.3s var(--ease);
+}
+.sem-btn:hover { background: var(--pool); transform: translateY(-2px); }
+.sem-alt { text-align: center; font-size: 13px; font-weight: 700; color: var(--pool); text-decoration: underline; text-underline-offset: 3px; }
+.sem-done { display: none; font-size: 13px; font-weight: 700; color: #3d5361; text-align: center; padding: 12px 0; }
+
+.sem.is-next { background: #ffffff; box-shadow: inset 4px 0 0 var(--aqua); }
+.sem.is-next .sem-status { background: var(--aqua); color: #ffffff; }
+.sem.is-now .sem-status { background: var(--flare); color: var(--ink-strong); }
+.sem.is-past { background: var(--canvas-warm); }
+.sem.is-past .sem-day { color: #3d5361; }
+.sem.is-past .sem-status { background: rgba(4, 31, 42, 0.1); color: #3d5361; }
+.sem.is-past .sem-btn,
+.sem.is-past .sem-alt { display: none; }
+.sem.is-past .sem-done { display: block; }
+.sem-allpast { margin-top: 20px; font-size: 16px; font-weight: 600; color: var(--ink); }
+
+.topics-head { margin-bottom: 28px; max-width: 880px; }
+.topics-head p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: #102b36; max-width: 72ch; }
+
+@media (max-width: 980px) {
+  .sem { grid-template-columns: 140px minmax(0, 1fr); }
+  .sem-action { grid-column: 2; flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .sem-done { text-align: left; padding: 0; }
+}
+@media (max-width: 640px) {
+  .sem { grid-template-columns: 1fr; gap: 14px; padding: 24px 20px; }
+  .sem-date { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+  .sem-day { font-size: 26px; }
+  .sem-action { grid-column: 1; flex-direction: column; align-items: stretch; }
+  .sem-title { font-size: 21px; }
 }
 
 .topics-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: rgba(4, 31, 42, 0.18); border-radius: 8px; overflow: hidden; box-shadow: 0 26px 60px -50px rgba(4, 31, 42, 0.65); }
@@ -1474,6 +1575,10 @@ footer a:hover { color: var(--aqua-light); }
       <p class="hero-note">
         Seminārus pabeidzot, dalībnieki saņem Treneru tālākizglītības centra sertifikātus, kas ir derīgi iesniegšanai LSFP sertifikācijai un resertifikācijai.
       </p>
+      <a href="#seminar-schedule" class="hero-next" id="heroNext">
+        <span class="hero-next-label">Nākamais seminārs</span>
+        <span class="hero-next-text" id="heroNextText">13.–14.12. · Peldētāju funkcionālās un tehniskās sagatavotības mijiedarbība</span>
+      </a>
       <div class="hero-cta-group">
         <a href="#seminars" class="btn btn-primary">
           <span>Skatīt seminārus</span>
@@ -1577,10 +1682,10 @@ footer a:hover { color: var(--aqua-light); }
       </div>
       <div class="seminars-meta">
         <p>
-          <span>Nodarbības var organizēt kā atsevišķu lekciju, īsu semināru vai vairāku dienu kursu. Formāts tiek pielāgots grupai, norises vietai un dalībnieku līmenim.</span>
+          <span>BDR Aqualification piedāvā tālākizglītības semināru ciklu peldēšanā 2026./2027. gadam peldēšanas treneriem, sporta skolotājiem un sporta speciālistiem.</span>
         </p>
         <p>
-          <span>Tēmas paredzētas peldēšanas treneriem, sporta skolotājiem un speciālistiem, kas strādā ar dažāda vecuma peldētājiem.</span>
+          <span>Semināri notiek Ogrē, peldbaseina “Neptūns” telpās (<a class="inline-link" href="https://www.google.com/maps/search/?api=1&amp;query=Me%C5%BEa+prospekts+9%2C+Ogre" target="_blank" rel="noopener">Meža prospekts 9</a>). Seminārus vada Dr. Jeļena Solovjova.</span>
         </p>
         <div class="cert-badge">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
@@ -1589,8 +1694,137 @@ footer a:hover { color: var(--aqua-light); }
       </div>
     </div>
 
-    <div class="seminars-caption reveal">
-      <span>"Cik daudz jātrenējas? Kāpēc daži peldētāji daudz trenējas, bet rezultāts neuzlabojas? Kas ir svarīgāk: izturība, ātrums vai veselība?"</span>
+    <div class="sem-schedule reveal" id="seminar-schedule">
+      <div class="sem-schedule-head">
+        <span class="eyebrow"><span class="dot"></span><span>Semināru kalendārs 2026./2027.</span></span>
+        <h3 class="display">Tālākizglītības semināru cikls <em>peldēšanā</em>.</h3>
+      </div>
+
+      <ol class="sem-list">
+        <li class="sem is-past" data-start="2026-10-18" data-end="2026-10-18" data-label="18.10." data-title="Sporta peldēšanas veids — brass">
+          <div class="sem-date">
+            <time class="sem-day" datetime="2026-10-18">18.10.</time>
+            <span class="sem-weekday">svētdiena</span>
+            <span class="sem-time">9.00–16.00</span>
+          </div>
+          <div class="sem-body">
+            <span class="sem-status">Noticis</span>
+            <h4 class="sem-title">Sporta peldēšanas veids — brass</h4>
+            <p class="sem-lead">Brass ne vienmēr ir treneru iecienītākais peldēšanas veids — tas ir tehniski sarežģīts, un tam nav viena “pareizā” tehnikas modeļa.</p>
+            <details class="sem-theses">
+              <summary>Lasīt tēzes</summary>
+              <p>Brasa tehnikai ir daudz variāciju. Trenera uzdevums nav visus peldētājus iekļaut vienā modelī, bet palīdzēt katram, pieaugot meistarībai, atrast savu efektīvāko kustību risinājumu.</p>
+              <p>Ne katrs peldētājs kļūs par augstas klases brasistu, taču brasa apguve ir vērtīga ikvienam jaunajam peldētājam. Augot mainās ķermeņa proporcijas un kustību iespējas, tāpēc sākumā vēl nevaram zināt, kurš peldēšanas veids un tehnikas variants nākotnē būs vispiemērotākais.</p>
+            </details>
+            <p class="sem-place">Ogre, peldbaseins “Neptūns”, Meža prospekts 9</p>
+          </div>
+          <div class="sem-action">
+            <a class="sem-btn" href="https://forms.gle/DjcBddpnK1Dsy1ZX9" target="_blank" rel="noopener">Programma un reģistrācija<span aria-hidden="true"> ↗</span></a>
+            <span class="sem-done">Seminārs ir noticis</span>
+          </div>
+        </li>
+
+        <li class="sem is-past" data-start="2026-11-01" data-end="2026-11-01" data-label="01.11." data-title="Sporta peldēšanas veids — tauriņstils">
+          <div class="sem-date">
+            <time class="sem-day" datetime="2026-11-01">01.11.</time>
+            <span class="sem-weekday">svētdiena</span>
+            <span class="sem-time">9.00–16.00</span>
+          </div>
+          <div class="sem-body">
+            <span class="sem-status">Noticis</span>
+            <h4 class="sem-title">Sporta peldēšanas veids — tauriņstils</h4>
+            <p class="sem-lead">Tauriņstils ne vienmēr ir tik sarežģīts, kā sākumā šķiet. Daudz kas ir atkarīgs no tā, kā mēs to mācām.</p>
+            <details class="sem-theses">
+              <summary>Lasīt tēzes</summary>
+              <p>Vai tiešām vispirms jāmāca veidot “vilni” ar ķermeni? Varbūt svarīgāk ir iemācīt virzīt ķermeni uz priekšu un izmantot vilni, kas rodas, ķermenim virzoties uz priekšu ar roku un kāju kustību palīdzību, nevis mākslīgi veidot viļņveida kustības.</p>
+              <p>Kāpēc ir grūti izcelt rokas no ūdens? Ja pareizi izmanto plecu joslas kustību, roku pārnešana kļūst daudz vieglāka. Pārdomāta mācīšanas secība palīdz apgūt tauriņstila tehniku dabiskāk un vieglāk.</p>
+            </details>
+            <p class="sem-place">Ogre, peldbaseins “Neptūns”, Meža prospekts 9</p>
+          </div>
+          <div class="sem-action">
+            <a class="sem-btn" href="https://forms.gle/n3E2LFsKQq45Cg9J8" target="_blank" rel="noopener">Programma un reģistrācija<span aria-hidden="true"> ↗</span></a>
+            <span class="sem-done">Seminārs ir noticis</span>
+          </div>
+        </li>
+
+        <li class="sem is-past" data-start="2026-11-15" data-end="2026-11-16" data-label="15.–16.11." data-title="Peldēšanas didaktika">
+          <div class="sem-date">
+            <time class="sem-day" datetime="2026-11-15">15.–16.11.</time>
+            <span class="sem-weekday">svētdiena, pirmdiena</span>
+            <span class="sem-time">9.00–16.00</span>
+          </div>
+          <div class="sem-body">
+            <span class="sem-status">Noticis</span>
+            <h4 class="sem-title">Peldēšanas didaktika</h4>
+            <p class="sem-lead">Peldēšanas mācīšana nesākas ar kraula, brasa vai cita peldēšanas veida tehnikas apguvi. Vispirms cilvēkam jāiemācās kontrolēt savu ķermeni un elpošanu ūdenī.</p>
+            <details class="sem-theses">
+              <summary>Lasīt tēzes</summary>
+              <p>Bieži sakām — “pierast pie ūdens”. Taču tā nav tikai pieradināšana. Cilvēkam jāiemācās sajust un vadīt savu ķermeni jaunā vidē.</p>
+              <p>Arī elpošanas apguve nav tikai “pūst burbuļus”. Tā ir prasme apzināti kontrolēt visu elpošanas ciklu ūdenī.</p>
+              <p>Svarīgi iemācīties sajust, saglabāt un atjaunot ķermeņa līdzsvaru dažādās pozās, kā arī mērķtiecīgi pārvietot visu ķermeni, izmantojot roku kustības un ūdens pretestību, saskaņā ar elpošanu.</p>
+            </details>
+            <p class="sem-place">Ogre, peldbaseins “Neptūns”, Meža prospekts 9</p>
+          </div>
+          <div class="sem-action">
+            <a class="sem-btn" href="https://forms.gle/avstLTfFiVCfi5AC7" target="_blank" rel="noopener">Programma un reģistrācija<span aria-hidden="true"> ↗</span></a>
+            <span class="sem-done">Seminārs ir noticis</span>
+          </div>
+        </li>
+
+        <li class="sem is-next" data-start="2026-12-13" data-end="2026-12-14" data-label="13.–14.12." data-title="Peldētāju funkcionālās un tehniskās sagatavotības mijiedarbība">
+          <div class="sem-date">
+            <time class="sem-day" datetime="2026-12-13">13.–14.12.</time>
+            <span class="sem-weekday">svētdiena, pirmdiena</span>
+            <span class="sem-time">9.00–16.00</span>
+          </div>
+          <div class="sem-body">
+            <span class="sem-status">Nākamais</span>
+            <h4 class="sem-title">Peldētāju funkcionālās un tehniskās sagatavotības mijiedarbība</h4>
+            <p class="sem-lead">Cik daudz jātrenējas? Kāpēc daži peldētāji daudz trenējas, bet rezultāts neuzlabojas? Kas ir svarīgāk: izturība, ātrums vai veselība?</p>
+            <details class="sem-theses">
+              <summary>Lasīt tēzes</summary>
+              <p>Treniņu / nodarbību slodzes klasifikācija peldēšanā (dažādu valstu piemēri). Plānošana, kontrole dažādā vecumā. Peldētāju tehniskās un funkcionālās sagatavotības testēšanas varianti dažādā vecumā. Individuālās treniņu slodzes veidošana.</p>
+            </details>
+            <p class="sem-place">Ogre, peldbaseins “Neptūns”, Meža prospekts 9</p>
+          </div>
+          <div class="sem-action">
+            <a class="sem-btn" href="https://wa.me/37129623902?text=Sveiki%2C%20Dr.%20Solovjova%21%20V%C4%93los%20pieteikties%20semin%C4%81ram%20%E2%80%9CPeld%C4%93t%C4%81ju%20funkcion%C4%81l%C4%81s%20un%20tehnisk%C4%81s%20sagatavot%C4%ABbas%20mijiedarb%C4%ABba%E2%80%9D%20%2813.%E2%80%9314.12.2026.%2C%20Ogre%2C%20peldbaseins%20%E2%80%9CNept%C5%ABns%E2%80%9D%29.%0AV%C4%81rds%2C%20uzv%C4%81rds%3A%20%0AOrganiz%C4%81cija%20%2F%20klubs%3A%20" target="_blank" rel="noopener">Pieteikties WhatsApp</a>
+            <a class="sem-alt" href="mailto:elena.aqualification.lv@gmail.com?subject=Pieteikums%20semin%C4%81ram%3A%20Peld%C4%93t%C4%81ju%20funkcion%C4%81l%C4%81s%20un%20tehnisk%C4%81s%20sagatavot%C4%ABbas%20mijiedarb%C4%ABba%20%2813.%E2%80%9314.12.2026.%29&amp;body=Sveiki%2C%20Dr.%20Solovjova%2C%0A%0AV%C4%93los%20pieteikties%20semin%C4%81ram%20%E2%80%9CPeld%C4%93t%C4%81ju%20funkcion%C4%81l%C4%81s%20un%20tehnisk%C4%81s%20sagatavot%C4%ABbas%20mijiedarb%C4%ABba%E2%80%9D%20%2813.%E2%80%9314.12.2026.%2C%20Ogre%2C%20peldbaseins%20%E2%80%9CNept%C5%ABns%E2%80%9D%29.%0A%0AV%C4%81rds%2C%20uzv%C4%81rds%3A%20%0AOrganiz%C4%81cija%20%2F%20klubs%3A%20%0AT%C4%81lrunis%3A%20%0A%0AAr%20cie%C5%86u">vai pa e-pastu</a>
+            <span class="sem-done">Seminārs ir noticis</span>
+          </div>
+        </li>
+
+        <li class="sem" data-start="2027-01-10" data-end="2027-01-10" data-label="10.01.2027." data-title="Plecu joslas un kakla daļas traumu iemesli un profilaktiskā metodika peldēšanā">
+          <div class="sem-date">
+            <time class="sem-day" datetime="2027-01-10">10.01.2027.</time>
+            <span class="sem-weekday">svētdiena</span>
+            <span class="sem-time">Laiks tiks precizēts</span>
+          </div>
+          <div class="sem-body">
+            <span class="sem-status"></span>
+            <h4 class="sem-title">Plecu joslas un kakla daļas traumu iemesli un profilaktiskā metodika peldēšanā</h4>
+            <p class="sem-lead">Peldētāji, kas piedalās sacensībās, veic ļoti lielu skaitu atkārtotu plecu kompleksa kustību, ieskaitot kustības kakla daļā; liels treniņu apjoms var veicināt mīksto audu pārslodzi.</p>
+            <details class="sem-theses">
+              <summary>Lasīt tēzes</summary>
+              <p>Nav viena faktora: “smaga slodze → trauma”. Mūsdienu peldētāju novērtēšanā arvien vairāk tiek ņemta vērā nevis atsevišķa locītava, bet gan muskuļu funkcijas, lāpstiņas, pleca, kakla, rumpja un treniņu slodzes mijiedarbība.</p>
+              <p>Balstoties uz personīgo pētījumu datiem, ir izveidota kakla un plecu joslas neracionālo adaptāciju profilakses metodika.</p>
+            </details>
+            <p class="sem-place">Ogre, peldbaseins “Neptūns”, Meža prospekts 9</p>
+          </div>
+          <div class="sem-action">
+            <a class="sem-btn" href="https://wa.me/37129623902?text=Sveiki%2C%20Dr.%20Solovjova%21%20V%C4%93los%20pieteikties%20semin%C4%81ram%20%E2%80%9CPlecu%20joslas%20un%20kakla%20da%C4%BCas%20traumu%20iemesli%20un%20profilaktisk%C4%81%20metodika%20peld%C4%93%C5%A1an%C4%81%E2%80%9D%20%2810.01.2027.%2C%20Ogre%2C%20peldbaseins%20%E2%80%9CNept%C5%ABns%E2%80%9D%29.%0AV%C4%81rds%2C%20uzv%C4%81rds%3A%20%0AOrganiz%C4%81cija%20%2F%20klubs%3A%20" target="_blank" rel="noopener">Pieteikties WhatsApp</a>
+            <a class="sem-alt" href="mailto:elena.aqualification.lv@gmail.com?subject=Pieteikums%20semin%C4%81ram%3A%20Plecu%20joslas%20un%20kakla%20da%C4%BCas%20traumu%20iemesli%20un%20profilaktisk%C4%81%20metodika%20peld%C4%93%C5%A1an%C4%81%20%2810.01.2027.%29&amp;body=Sveiki%2C%20Dr.%20Solovjova%2C%0A%0AV%C4%93los%20pieteikties%20semin%C4%81ram%20%E2%80%9CPlecu%20joslas%20un%20kakla%20da%C4%BCas%20traumu%20iemesli%20un%20profilaktisk%C4%81%20metodika%20peld%C4%93%C5%A1an%C4%81%E2%80%9D%20%2810.01.2027.%2C%20Ogre%2C%20peldbaseins%20%E2%80%9CNept%C5%ABns%E2%80%9D%29.%0A%0AV%C4%81rds%2C%20uzv%C4%81rds%3A%20%0AOrganiz%C4%81cija%20%2F%20klubs%3A%20%0AT%C4%81lrunis%3A%20%0A%0AAr%20cie%C5%86u">vai pa e-pastu</a>
+            <span class="sem-done">Seminārs ir noticis</span>
+          </div>
+        </li>
+      </ol>
+
+      <p class="sem-allpast" hidden>Šī cikla semināri ir noslēgušies. Par nākamajiem semināriem un lekcijām pēc pieprasījuma — <a class="inline-link" href="#contact">rakstiet Jeļenai</a>.</p>
+    </div>
+
+    <div class="topics-head reveal">
+      <h3 class="display">Citas tēmas — <em>pēc pieprasījuma</em>.</h3>
+      <p>Nodarbības var organizēt kā atsevišķu lekciju, īsu semināru vai vairāku dienu kursu. Formāts tiek pielāgots grupai, norises vietai un dalībnieku līmenim. Tēmas paredzētas peldēšanas treneriem, sporta skolotājiem un speciālistiem, kas strādā ar dažāda vecuma peldētājiem.</p>
     </div>
 
     <div class="topics-list reveal">
@@ -1999,6 +2233,44 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     setTimeout(() => { window.scrollTo({ top: scrollTo(), behavior: 'smooth' }); }, 1200);
   });
 });
+
+// ===== Seminar schedule status (past / next / today) =====
+(function () {
+  const items = Array.from(document.querySelectorAll('.sem[data-start]'));
+  if (!items.length) return;
+  let today;
+  try {
+    today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Riga', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  } catch (e) {
+    today = new Date().toISOString().slice(0, 10);
+  }
+  let next = null;
+  items.forEach(item => {
+    const start = item.dataset.start;
+    const end = item.dataset.end || start;
+    const status = item.querySelector('.sem-status');
+    item.classList.remove('is-past', 'is-next', 'is-now');
+    if (status) status.textContent = '';
+    if (end < today) {
+      item.classList.add('is-past');
+      if (status) status.textContent = 'Noticis';
+    } else if (!next) {
+      next = item;
+      const isNow = start <= today;
+      item.classList.add('is-next');
+      if (isNow) item.classList.add('is-now');
+      if (status) status.textContent = isNow ? 'Notiek šodien' : 'Nākamais';
+    }
+  });
+  const allPast = document.querySelector('.sem-allpast');
+  if (allPast) allPast.hidden = !!next;
+  const heroNext = document.getElementById('heroNext');
+  const heroNextText = document.getElementById('heroNextText');
+  if (heroNext) {
+    heroNext.hidden = !next;
+    if (next && heroNextText) heroNextText.textContent = next.dataset.label + ' · ' + next.dataset.title;
+  }
+})();
 
 // ===== Reveal on scroll =====
 const io = new IntersectionObserver((entries) => {
