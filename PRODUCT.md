@@ -26,7 +26,7 @@ Do not make the page feel like a generic AI landing page, a startup sales funnel
 - Prefer direct contact and clear sections over heavy persuasion.
 - Keep the turtle and "Peldēšana ir dzīve" identity as brand texture, not as a gimmick.
 - Use photos and documents as evidence; do not imply affiliations the site cannot prove.
-- Keep the public site Latvian-only for now. English can return later as a separate, deliberate addition after the Latvian site is stable.
+- Latvian is the primary language; the English version (`/en/`) is a faithful full translation for visitors outside Latvia. Keep both in sync, do not invent English-only claims, and be clear that seminars are held in Latvian.
 
 ## Accessibility & Inclusion
 

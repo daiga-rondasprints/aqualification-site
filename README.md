@@ -34,10 +34,27 @@ Remove the old SiteGround hosting A record for the apex if it conflicts. Propaga
 
 ## Editing content
 
-Everything is in `index.html` — one file, inline CSS and JS. The public site is Latvian-only for now; do not add a language toggle or hidden English copy until the Latvian version is approved.
+The site is bilingual. Latvian is the primary version at the root, and English is a full copy under `en/`:
+
+| Latvian | English |
+|---|---|
+| `index.html` | `en/index.html` |
+| `ogre-turtle-swim-2025.html` | `en/ogre-turtle-swim-2025.html` |
+
+**Always change both language versions together** (text, seminars, links, JSON-LD). Shared styles and scripts live in `site.css` / `site.js` (homepage) and `ogre-turtle-swim-2025.css` / `.js` (event page); English pages reference them with `../`.
+
+### Language selection
+
+`language.js` + `language.css` power the globe dropdown (LV / EN) in the top right of every page.
+
+- A first-time visitor on a Latvian page whose browser language is not Latvian is redirected to the English page (path, query and hash are kept). English pages never redirect, and search-engine bots are never redirected.
+- A choice made in the dropdown is remembered in `localStorage` (`aq-lang`) and wins over the browser language. `?lang=lv` / `?lang=en` sets the choice explicitly.
+- Each page declares `hreflang` alternates (lv, en, x-default) and `canonical`; `sitemap.xml` lists all four pages.
+
+Run the unit tests for the language logic with `node --test` from the repository root.
 
 ### Seminar schedule
 
-The seminar calendar lives in `#seminar-schedule` inside the seminars section of `index.html`. Each seminar is an `<li class="sem">` with `data-start` / `data-end` (YYYY-MM-DD), `data-label` and `data-title`. On page load, a small script compares these dates with today's date in Riga. It marks past seminars as "Noticis", hides their registration buttons, highlights the next seminar and updates the "Nākamais seminārs" link in the hero. Keep the static `is-past` / `is-next` classes roughly current for no-JS visitors, and update the `EducationEvent` JSON-LD in `<head>` when seminars change.
+The seminar calendar lives in `#seminar-schedule` inside the seminars section of `index.html` (and `en/index.html`). Each seminar is an `<li class="sem">` with `data-start` / `data-end` (YYYY-MM-DD), `data-label` and `data-title`. On page load, `site.js` compares these dates with today's date in Riga. It marks past seminars as "Noticis" / "Completed", hides their registration buttons, highlights the next seminar and updates the "Nākamais seminārs" / "Next seminar" link in the hero. Keep the static `is-past` / `is-next` classes roughly current for no-JS visitors, and update the `EducationEvent` JSON-LD in `<head>` when seminars change.
 
 Raw content from Lena goes in `inputs/`, which is git-ignored and not published.

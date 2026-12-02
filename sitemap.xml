@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://aqualification.lv/</loc>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://aqualification.lv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aqualification.lv/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aqualification.lv/"/>
+  </url>
+  <url>
+    <loc>https://aqualification.lv/en/</loc>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://aqualification.lv/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aqualification.lv/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aqualification.lv/"/>
+  </url>
+  <url>
+    <loc>https://aqualification.lv/ogre-turtle-swim-2025.html</loc>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://aqualification.lv/ogre-turtle-swim-2025.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aqualification.lv/en/ogre-turtle-swim-2025.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aqualification.lv/ogre-turtle-swim-2025.html"/>
+  </url>
+  <url>
+    <loc>https://aqualification.lv/en/ogre-turtle-swim-2025.html</loc>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://aqualification.lv/ogre-turtle-swim-2025.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aqualification.lv/en/ogre-turtle-swim-2025.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aqualification.lv/ogre-turtle-swim-2025.html"/>
+  </url>
+</urlset>

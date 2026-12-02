@@ -1,0 +1,65 @@
+/* Language selector (globe dropdown) shared by all pages */
+.lang-switch {
+  position: relative;
+  flex-shrink: 0;
+  font-family: 'Manrope', -apple-system, sans-serif;
+}
+.lang-switch > summary {
+  list-style: none;
+  display: inline-flex; align-items: center; gap: 6px;
+  min-width: 44px; min-height: 44px; padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(13, 148, 136, 0.35);
+  background: rgba(255, 255, 255, 0.72);
+  color: #083344;
+  font-size: 14px; font-weight: 800; letter-spacing: 0.04em;
+  cursor: pointer; user-select: none;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.lang-switch > summary::-webkit-details-marker { display: none; }
+.lang-switch > summary:hover,
+.lang-switch[open] > summary { background: #083344; border-color: #083344; color: #f4fbf8; }
+.lang-switch > summary:focus-visible,
+.lang-switch-menu a:focus-visible { outline: 3px solid #14b8a6; outline-offset: 2px; }
+.lang-switch-globe { width: 18px; height: 18px; flex-shrink: 0; }
+.lang-switch-caret { width: 10px; height: 10px; flex-shrink: 0; transition: transform 0.2s ease; }
+.lang-switch[open] .lang-switch-caret { transform: rotate(180deg); }
+.lang-switch-menu {
+  position: absolute; top: calc(100% + 8px); right: 0; z-index: 200;
+  min-width: 176px; margin: 0; padding: 6px; list-style: none;
+  background: #f4fbf8;
+  border: 1px solid #b8d8d2; border-radius: 14px;
+  box-shadow: 0 18px 40px -18px rgba(4, 31, 42, 0.45);
+}
+.lang-switch-menu a {
+  display: flex; align-items: center; gap: 12px;
+  min-height: 44px; padding: 8px 12px; border-radius: 10px;
+  color: #0d1f2d; font-size: 15px; font-weight: 600;
+}
+.lang-switch-menu a::after { display: none; }
+.lang-switch-menu a:hover { background: #ccfbf1; color: #083344; }
+.lang-switch-menu a[aria-current="true"] { background: #e6fffa; color: #006b7a; font-weight: 800; }
+.lang-switch-code {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 30px; height: 22px; padding: 0 4px; border-radius: 6px;
+  background: #083344; color: #f4fbf8;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.06em;
+}
+.lang-switch-menu a[aria-current="true"] .lang-switch-code { background: #0d9488; }
+
+/* Event page nav: keep the selector at the far right when the links are hidden */
+.site-nav .lang-switch { margin-left: 4px; }
+@media (max-width: 900px) {
+  .site-nav .lang-switch { margin-left: auto; }
+}
+
+/* Very narrow phones: drop the caret and tighten the logo so the nav fits */
+@media (max-width: 400px) {
+  .lang-switch > summary { padding: 0 10px; gap: 5px; }
+  .lang-switch-caret { display: none; }
+  nav.site .container, .site-nav .container { gap: 10px; }
+  .nav-actions { gap: 8px; }
+  .logo-img, .logo img { width: 48px; height: 48px; }
+  .logo { gap: 8px; font-size: 15px; }
+  .logo-name { font-size: 15px; }
+}
