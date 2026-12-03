@@ -7,7 +7,17 @@ body {
   line-height: 1.6;
 }
 img, video { max-width: 100%; display: block; }
+img { height: auto; }
 a { color: inherit; text-decoration: none; }
+.skip-link {
+  position: fixed; top: 12px; left: 12px; z-index: 2000;
+  padding: 10px 18px; border-radius: 6px;
+  background: #083344; color: #fff; font-weight: 700; font-size: 14px;
+  transform: translateY(-200%); transition: transform 0.2s ease;
+}
+.skip-link:focus { transform: translateY(0); outline: 3px solid #14b8a6; outline-offset: 2px; }
+main:focus { outline: none; }
+a:focus-visible { outline: 3px solid #14b8a6; outline-offset: 3px; }
 .display { font-family: 'Bitter', Georgia, serif; font-weight: 400; letter-spacing: 0; line-height: 1.04; }
 .container { max-width: 1180px; margin: 0 auto; padding: 0 32px; }
 .site-nav {
@@ -148,6 +158,7 @@ h1 { font-size: clamp(48px, 8vw, 96px); max-width: 840px; text-wrap: balance; }
   display: grid; place-items: center; font-size: 30px; line-height: 1; cursor: pointer;
 }
 .lightbox-button:hover, .lightbox-button:focus-visible { background: rgba(13, 148, 136, 0.82); outline: none; }
+.lightbox-button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 .lightbox-close { grid-column: 3; grid-row: 1; align-self: center; justify-self: center; }
 .lightbox-prev { grid-column: 1; grid-row: 2; align-self: center; justify-self: center; }
 .lightbox-next { grid-column: 3; grid-row: 2; align-self: center; justify-self: center; }
@@ -156,6 +167,7 @@ h1 { font-size: clamp(48px, 8vw, 96px); max-width: 840px; text-wrap: balance; }
 .result-block { margin-top: 28px; background: #f4fbf8; border: 1px solid rgba(13, 148, 136, 0.18); border-radius: 8px; overflow: hidden; }
 .result-block h3 { padding: 22px 24px; font-family: 'Bitter', Georgia, serif; font-size: 26px; color: #083344; border-bottom: 1px solid rgba(13, 148, 136, 0.18); }
 .table-wrap { overflow-x: auto; }
+.table-wrap:focus-visible { outline: 3px solid #0d9488; outline-offset: -3px; }
 table { width: 100%; border-collapse: collapse; min-width: 720px; }
 th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid rgba(13, 148, 136, 0.14); font-size: 14px; }
 th { color: #006b7a; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
@@ -194,5 +206,5 @@ tr:last-child td { border-bottom: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .gallery-grid img, .lightbox { transition: none; }
+  .gallery-grid img, .lightbox, .skip-link { transition: none; }
 }

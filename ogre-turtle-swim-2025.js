@@ -76,4 +76,19 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') closeLightbox();
   if (event.key === 'ArrowLeft') moveLightbox(-1);
   if (event.key === 'ArrowRight') moveLightbox(1);
+  if (event.key === 'Tab') {
+    const focusable = [closeButton, prevButton, nextButton];
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (!lightbox.contains(document.activeElement)) {
+      event.preventDefault();
+      first.focus();
+    } else if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
 });
