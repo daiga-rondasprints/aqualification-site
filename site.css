@@ -488,7 +488,7 @@ nav.site .container { display: flex; align-items: center; justify-content: flex-
   display: inline-flex; align-self: flex-start; align-items: center;
   padding: 5px 12px; border-radius: 100px; font-size: 12px;
   letter-spacing: 0.02em; font-weight: 700;
-  background: var(--canvas); color: var(--aqua); border: 1px solid var(--aqua);
+  background: var(--canvas); color: var(--pool); border: 1px solid var(--pool);
   margin-bottom: 16px; transition: all 0.4s var(--ease);
 }
 .tier-card.flagship .tier-tag { background: var(--ink-strong); color: var(--aqua-light); border-color: var(--ink-strong); }
@@ -637,7 +637,7 @@ nav.site .container { display: flex; align-items: center; justify-content: flex-
 .sem-done { display: none; font-size: 13px; font-weight: 700; color: #3d5361; text-align: center; padding: 12px 0; }
 
 .sem.is-next { background: #ffffff; box-shadow: inset 4px 0 0 var(--aqua); }
-.sem.is-next .sem-status { background: var(--aqua); color: #ffffff; }
+.sem.is-next .sem-status { background: var(--pool); color: #ffffff; }
 .sem.is-now .sem-status { background: var(--flare); color: var(--ink-strong); }
 .sem.is-past { background: var(--canvas-warm); }
 .sem.is-past .sem-day { color: #3d5361; }
