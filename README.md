@@ -2,6 +2,8 @@
 
 Static site for Dr. Jeļena Solovjova — swimming coach education, seminars, consultations.
 
+Picking up recent work? See the [site handoff](HANDOFF.md) for the current seminar schedule and verification steps.
+
 ## Deploy to GitHub Pages
 
 1. Create a new GitHub repo (e.g. `aqualification-site`) and push these files:
