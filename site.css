@@ -626,6 +626,8 @@ nav.site .container { display: flex; align-items: center; justify-content: flex-
 .sem-theses p { margin-top: 10px; }
 .sem-place { margin-top: 14px; font-size: 13px; font-weight: 600; color: #3d5361; }
 .sem-place::before { content: "📍 "; }
+.sem-fee { margin-top: 4px; font-size: 13px; font-weight: 700; color: var(--ink, #0b2230); }
+.sem.is-past .sem-fee { display: none; }
 .sem-action { display: flex; flex-direction: column; align-items: stretch; gap: 10px; padding-top: 4px; }
 .sem-btn {
   display: inline-flex; justify-content: center; align-items: center; text-align: center;
